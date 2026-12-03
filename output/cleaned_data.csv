@@ -1,0 +1,27 @@
+customer_id,customer_name,age,gender,city,email,salary,purchase_amount
+1001,Alice Johnson,28,Female,New York,alice.johnson@example.com,72000.0,450.5
+1002,Bob Smith,34,Male,Los Angeles,bob.smith@example.com,85000.0,1200.0
+1003,Charlie Brown,34,Male,Chicago,charlie.b@example.com,64000.0,310.75
+1004,Diana Prince,29,Female,New York,diana.prince@example.com,76500.0,890.0
+1005,Evan Wright,42,Male,Houston,not_provided@unknown.com,95000.0,150.25
+1006,Fiona Gallagher,31,Female,Boston,fiona.g@example.com,58000.0,520.2
+1007,George Miller,34,Male,Miami,george.miller@example.com,61000.0,275.0
+1008,Hannah Abbott,26,Female,Seattle,hannah.abbott@example.com,76500.0,640.8
+1009,Ian Malcolm,45,Male,Austin,ian.malcolm@example.com,112000.0,520.2
+1010,Julia Roberts,37,Female,Denver,julia.roberts@example.com,78000.0,530.4
+1011,Kevin Hart,34,Male,Atlanta,kevin.hart@example.com,89000.0,720.0
+1012,Laura Palmer,34,Female,Portland,not_provided@unknown.com,67000.0,415.6
+1013,Michael Scott,41,Male,Scranton,michael.scott@dundermifflin.com,75000.0,980.0
+1014,Nina Simone,33,Female,New York,nina.simone@example.com,76500.0,1100.25
+1015,Oscar Martinez,39,Male,Scranton,oscar.m@dundermifflin.com,82000.0,520.2
+1016,Pam Beesly,30,Female,Scranton,pam.beesly@dundermifflin.com,54000.0,320.0
+1017,Quentin Tarantino,52,Male,Los Angeles,quentin.t@example.com,135000.0,2400.0
+1018,Rachel Green,29,Female,New York,rachel.green@example.com,69000.0,875.5
+1019,Steve Rogers,36,Male,Boston,steve.rogers@example.com,76500.0,510.0
+1020,Tina Turner,48,Female,Miami,tina.turner@example.com,91000.0,660.3
+1021,Uma Thurman,35,Male,Chicago,uma.t@example.com,88000.0,430.0
+1022,Victor Stone,27,Male,Seattle,victor.stone@example.com,73000.0,295.75
+1023,Wendy Darling,24,Female,Austin,not_provided@unknown.com,52000.0,185.0
+1024,Xavier Woods,38,Male,Denver,xavier.woods@example.com,79000.0,540.0
+1025,Yara Greyjoy,32,Female,Portland,yara.g@example.com,84000.0,520.2
+1026,Zack Morris,23,Male,Los Angeles,zack.morris@example.com,49000.0,210.0

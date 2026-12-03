@@ -1,0 +1,71 @@
+======================================================================
+DATA CLEANING & REPORTING AUTOMATION - EXECUTION REPORT
+======================================================================
+Generated At: 2026-12-03 13:17:15
+
+1. BEFORE vs AFTER SUMMARY
+----------------------------------------------------------------------
+Metric                                  Before           After
+Total Rows                                  30              26
+Total Columns                                8               8
+Missing Cells                                8               0
+Missing Percentage (%)                    3.33            0.00
+Duplicate Rows                               4               0
+
+2. COLUMN NAME STANDARDIZATION
+----------------------------------------------------------------------
+  Customer ID  ->  customer_id
+  Customer Name  ->  customer_name
+  Age  ->  age
+  Gender  ->  gender
+  City  ->  city
+  Email  ->  email
+  Salary  ->  salary
+  Purchase Amount  ->  purchase_amount
+
+3. MISSING VALUE ANALYSIS (ORIGINAL DATASET)
+----------------------------------------------------------------------
+         Column Data Type  Missing Count  Missing (%)
+         Salary   float64              3        10.00
+            Age   float64              2         6.67
+Purchase Amount   float64              2         6.67
+          Email    object              1         3.33
+         Gender    object              0         0.00
+  Customer Name    object              0         0.00
+    Customer ID     int64              0         0.00
+           City    object              0         0.00
+
+4. DUPLICATE RECORD ANALYSIS
+----------------------------------------------------------------------
+Exact Duplicates in Original Data      : 4 (13.33%)
+Duplicates Removed After Normalization : 4
+
+5. INVALID VALUES DETECTED & REMEDIATED
+----------------------------------------------------------------------
+  - age: 2 invalid value(s) | Rule: Must be between 0 and 120 | Samples: [-5.0, 250.0]
+  - salary: 1 invalid value(s) | Rule: Must be non-negative (>= 0) | Samples: [-50000.0]
+  - purchase_amount: 2 invalid value(s) | Rule: Must be non-negative (>= 0) | Samples: [-120.0, -45.0]
+  - email: 3 invalid value(s) | Rule: Must match valid email format (user@domain.tld) | Samples: ['evan.wright@invalid', 'laura_palmer.com', 'evan.wright@invalid']
+
+6. CLEANING ACTIONS LOG
+----------------------------------------------------------------------
+  1. Standardized 8 column names to snake_case.
+  2. Trimmed and normalized whitespace in 4 text column(s).
+  3. Standardized 'gender' values (e.g., m/MALE -> Male, f/female -> Female).
+  4. Standardized 'customer_name' to Title Case.
+  5. Standardized 'city' to Title Case.
+  6. Normalized 'email' addresses to lowercase.
+  7. Flagged 2 invalid 'age' value(s) outside [0, 120]: [-5.0, 250.0]
+  8. Flagged 1 negative 'salary' value(s): [-50000.0]
+  9. Flagged 2 negative 'purchase_amount' value(s): [-120.0, -45.0]
+  10. Flagged 3 invalid 'email' value(s): ['evan.wright@invalid', 'laura_palmer.com', 'evan.wright@invalid']
+  11. Removed 4 duplicate record(s) (after text normalization).
+  12. Imputed 4 missing value(s) in 'age' with median (34).
+  13. Imputed 1 missing value(s) in 'gender' with 'Male'.
+  14. Imputed 3 missing value(s) in 'email' with 'not_provided@unknown.com'.
+  15. Imputed 4 missing value(s) in 'salary' with median (76500.0).
+  16. Imputed 4 missing value(s) in 'purchase_amount' with median (520.2).
+
+======================================================================
+END OF REPORT
+======================================================================
